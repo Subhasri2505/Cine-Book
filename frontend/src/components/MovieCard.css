@@ -1,0 +1,25 @@
+.movie-card {
+  text-decoration: none; color: var(--text);
+  background: var(--surface); border-radius: 8px; overflow: hidden;
+  transition: transform 0.2s, box-shadow 0.2s;
+  cursor: pointer;
+}
+.movie-card:hover { transform: translateY(-4px); box-shadow: 0 8px 30px rgba(229,9,20,0.2); }
+.movie-poster { position: relative; aspect-ratio: 2/3; overflow: hidden; }
+.movie-poster img { width: 100%; height: 100%; object-fit: cover; transition: transform 0.3s; }
+.movie-card:hover .movie-poster img { transform: scale(1.05); }
+.movie-overlay {
+  position: absolute; inset: 0; background: rgba(0,0,0,0.6);
+  display: flex; align-items: center; justify-content: center;
+  opacity: 0; transition: opacity 0.3s;
+}
+.movie-card:hover .movie-overlay { opacity: 1; }
+.movie-rating {
+  position: absolute; top: 10px; right: 10px;
+  background: rgba(0,0,0,0.8); padding: 4px 10px; border-radius: 20px;
+  font-size: 0.8rem; font-weight: 600; color: var(--gold);
+}
+.movie-info { padding: 14px; }
+.movie-title { font-size: 1rem; margin-bottom: 6px; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+.movie-meta { font-size: 0.75rem; color: var(--text-muted); display: flex; gap: 6px; margin-bottom: 8px; }
+.movie-genres { display: flex; gap: 6px; flex-wrap: wrap; }

@@ -1,0 +1,16 @@
+.auth-page {
+  display: flex; align-items: center; justify-content: center;
+  background: radial-gradient(ellipse at center, rgba(229,9,20,0.08) 0%, transparent 70%);
+}
+.auth-card {
+  background: var(--surface); border: 1px solid var(--border); border-radius: 16px;
+  padding: 40px; width: 100%; max-width: 420px; text-align: center;
+}
+.auth-logo { font-size: 2.5rem; margin-bottom: 12px; }
+.auth-card h1 { font-size: 2rem; margin-bottom: 6px; }
+.auth-sub { color: var(--text-muted); margin-bottom: 30px; font-size: 0.9rem; }
+.auth-card form { text-align: left; }
+.auth-submit { width: 100%; padding: 14px; font-size: 1rem; border-radius: 8px; margin-top: 8px; }
+.auth-switch { margin-top: 20px; color: var(--text-muted); font-size: 0.9rem; }
+.auth-switch a { color: var(--primary); text-decoration: none; font-weight: 600; }
+.auth-switch a:hover { text-decoration: underline; }

@@ -1,0 +1,48 @@
+.show-header { margin-bottom: 30px; }
+.show-header h1 { font-size: 2rem; margin-bottom: 6px; }
+.show-meta { color: var(--text-muted); font-size: 0.9rem; }
+
+.screen-container { text-align: center; margin-bottom: 30px; }
+.screen {
+  display: inline-block; width: 60%; background: linear-gradient(to bottom, #fff, #aaa);
+  color: #333; padding: 8px 60px; border-radius: 50% 50% 0 0 / 20px 20px 0 0;
+  font-size: 0.7rem; font-weight: 700; letter-spacing: 4px;
+  box-shadow: 0 0 30px rgba(255,255,255,0.2); margin-bottom: 20px;
+}
+
+.seat-grid { max-width: 600px; margin: 0 auto 30px; }
+.seat-row { display: flex; align-items: center; gap: 8px; margin-bottom: 8px; justify-content: center; }
+.row-label { width: 20px; text-align: center; font-size: 0.75rem; color: var(--text-muted); font-weight: 600; }
+.seats { display: flex; gap: 6px; }
+
+.seat {
+  width: 34px; height: 30px; border-radius: 4px 4px 0 0; border: none;
+  cursor: pointer; font-size: 0.65rem; font-weight: 600; transition: all 0.15s;
+}
+.seat.available { background: var(--surface2); color: var(--text-muted); }
+.seat.available:hover { background: #2a2a2a; color: white; transform: scale(1.1); }
+.seat.selected { background: var(--primary); color: white; transform: scale(1.05); }
+.seat.booked { background: #333; color: #555; cursor: not-allowed; }
+
+.seat-legend { display: flex; justify-content: center; gap: 24px; margin-bottom: 30px; }
+.legend-item { display: flex; align-items: center; gap: 8px; font-size: 0.8rem; color: var(--text-muted); }
+.seat-sample { width: 24px; height: 20px; border-radius: 3px 3px 0 0; }
+.seat-sample.available { background: var(--surface2); border: 1px solid #444; }
+.seat-sample.selected { background: var(--primary); }
+.seat-sample.booked { background: #333; }
+
+.booking-summary {
+  position: sticky; bottom: 0; background: var(--surface);
+  border: 1px solid var(--border); border-radius: 12px 12px 0 0;
+  padding: 20px; margin-top: 20px;
+}
+.summary-info { display: flex; justify-content: space-between; align-items: center; margin-bottom: 14px; }
+.summary-seats { font-size: 0.85rem; color: var(--text-muted); margin-bottom: 4px; }
+.summary-count { font-weight: 600; }
+.summary-price { font-size: 1.8rem; font-weight: 700; color: var(--primary); font-family: 'Bebas Neue', sans-serif; }
+.btn-book { width: 100%; padding: 14px; font-size: 1rem; border-radius: 8px; }
+
+@media (max-width: 480px) {
+  .seat { width: 28px; height: 24px; font-size: 0.55rem; }
+  .seats { gap: 4px; }
+}

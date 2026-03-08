@@ -1,0 +1,34 @@
+.confirmation-card { max-width: 600px; margin: 0 auto; text-align: center; }
+.confirm-icon { font-size: 4rem; margin-bottom: 16px; animation: bounce 0.6s ease; }
+@keyframes bounce { 0%,100%{transform:scale(1)} 50%{transform:scale(1.2)} }
+.confirmation-card h1 { font-size: 2.5rem; margin-bottom: 8px; color: #51cf66; }
+.booking-id-label { color: var(--text-muted); margin-bottom: 30px; }
+
+.ticket {
+  background: var(--surface); border: 1px solid var(--border);
+  border-radius: 12px; overflow: hidden; margin-bottom: 30px; text-align: left;
+}
+.ticket-movie { display: flex; gap: 16px; padding: 24px; }
+.ticket-movie img { width: 80px; height: 120px; object-fit: cover; border-radius: 6px; }
+.ticket-movie h2 { font-size: 1.3rem; margin-bottom: 8px; }
+.ticket-movie p { color: var(--text-muted); font-size: 0.85rem; margin-bottom: 4px; }
+.ticket-divider {
+  height: 1px; background: var(--border); margin: 0 24px;
+  position: relative;
+}
+.ticket-divider::before, .ticket-divider::after {
+  content: ''; position: absolute; top: -12px; width: 24px; height: 24px;
+  background: var(--bg); border-radius: 50%;
+}
+.ticket-divider::before { left: -36px; }
+.ticket-divider::after { right: -36px; }
+
+.ticket-details { padding: 20px 24px; }
+.detail-row { display: flex; justify-content: space-between; padding: 8px 0; border-bottom: 1px solid var(--border); font-size: 0.9rem; }
+.detail-row span { color: var(--text-muted); }
+.detail-row.total { border: none; font-size: 1.1rem; padding-top: 16px; }
+.detail-row.total strong { color: var(--primary); font-size: 1.3rem; font-family: 'Bebas Neue', sans-serif; }
+.status.confirmed { color: #51cf66; }
+.status.cancelled { color: #ff6b6b; }
+
+.confirm-actions { display: flex; gap: 12px; justify-content: center; }
