@@ -20,7 +20,9 @@ const Register = () => {
       toast.success('Account created! 🎉');
       navigate('/');
     } catch (err) {
+      console.log(err);
       toast.error(err.response?.data?.message || 'Registration failed');
+
     } finally {
       setLoading(false);
     }
@@ -36,22 +38,22 @@ const Register = () => {
           <div className="form-group">
             <label>Full Name</label>
             <input type="text" placeholder="John Doe" value={form.name}
-              onChange={e => setForm({...form, name: e.target.value})} required />
+              onChange={e => setForm({ ...form, name: e.target.value })} required />
           </div>
           <div className="form-group">
             <label>Email</label>
             <input type="email" placeholder="you@example.com" value={form.email}
-              onChange={e => setForm({...form, email: e.target.value})} required />
+              onChange={e => setForm({ ...form, email: e.target.value })} required />
           </div>
           <div className="form-group">
             <label>Password</label>
             <input type="password" placeholder="Min 6 characters" value={form.password}
-              onChange={e => setForm({...form, password: e.target.value})} required />
+              onChange={e => setForm({ ...form, password: e.target.value })} required />
           </div>
           <div className="form-group">
             <label>Confirm Password</label>
             <input type="password" placeholder="Repeat password" value={form.confirm}
-              onChange={e => setForm({...form, confirm: e.target.value})} required />
+              onChange={e => setForm({ ...form, confirm: e.target.value })} required />
           </div>
           <button type="submit" className="btn btn-primary auth-submit" disabled={loading}>
             {loading ? 'Creating...' : 'Create Account'}
